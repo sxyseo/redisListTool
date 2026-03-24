@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller folders
+build/
+dist/
+*.spec
+
+# Project configuration files
+*.json
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDEs
+.idea/
+.vscode/
